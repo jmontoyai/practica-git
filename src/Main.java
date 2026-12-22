@@ -12,11 +12,14 @@ public class Main {
         Estudiante e1 = new Estudiante();
         e1.nombre = "Ana";
         e1.edad = 20;
+        e1.carrera = "Software";
         e1.mostrarInformacion();
 
         Estudiante e2 = new Estudiante();
         e2.nombre = "Luis";
         e2.edad = 22;
+        e2.carrera = "Sistemas";
         e2.mostrarInformacion();
     }
 }
+
