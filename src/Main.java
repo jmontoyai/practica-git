@@ -20,6 +20,13 @@ public class Main {
         e2.edad = 22;
         e2.carrera = "Sistemas";
         e2.mostrarInformacion();
+        
+        
+        Estudiante e3 = new Estudiante();
+        e3.nombre = "Jeniffer";
+        e3.edad = 19;
+        e3.carrera = "Tecnologia";
+        e3.mostrarInformacion();
     }
 }
 
